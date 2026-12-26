@@ -1,0 +1,8 @@
+lightkurve
+astropy
+astroquery
+pandas
+numpy
+scikit-learn
+xgboost
+tensorflow
