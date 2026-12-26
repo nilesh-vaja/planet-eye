@@ -26,7 +26,7 @@ Confusion matrix (rows = actual, columns = predicted: not planet, planet):
 
 ```
 [[1164  183]
- [ 143 1190]]
+ [ 143 1190]] 
 ```
 
 ![Results](images/results.png)
