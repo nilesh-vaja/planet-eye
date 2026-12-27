@@ -2,7 +2,7 @@
 
 A machine learning pipeline that classifies NASA **TESS Objects of Interest (TOIs)** as *planet* or *not planet*.
 
-Built for the **Bharatiya Antariksh Hackathon 2026** (ISRO Challenge #7), presented by ISRO and powered by Hack2skill. Team project.
+Built for the **Bharatiya Antariksh Hackathon 2026** (ISRO Challenge #7), presented by ISRO and powered by Hack2skill. Team project. 
 
 ![Pipeline](images/pipeline.png)
 
